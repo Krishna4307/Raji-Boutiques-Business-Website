@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#E2D0B6"/>
+    </linearGradient>
+    <linearGradient id="lehengaGold" x1="200" y1="380" x2="600" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2A3B"/>
+      <stop offset="52%" stop-color="#641E2B"/>
+      <stop offset="100%" stop-color="#400D17"/>
+    </linearGradient>
+    <linearGradient id="gold8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0DBAA"/>
+      <stop offset="50%" stop-color="#B08D57"/>
+      <stop offset="100%" stop-color="#7B5B2A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg8)"/>
+  <ellipse cx="420" cy="884" rx="220" ry="26" fill="#392D27" fill-opacity="0.16"/>
+  <!-- Custom Lehenga Choli + Dupatta Ensemble on Mannequin -->
+  <circle cx="420" cy="112" r="20" fill="url(#gold8)"/>
+  <path d="M390 136 L450 136 L458 188 L382 188 Z" fill="#EADAC2"/>
+  <!-- Embroidered Custom Choli -->
+  <path d="M352 190 C380 236 460 236 488 190 L548 218 L556 320 L504 330 L492 266 L484 356 L356 356 L348 266 L336 330 L284 320 L292 218 Z" fill="url(#lehengaGold)"/>
+  <path d="M352 190 C380 236 460 236 488 190" stroke="url(#gold8)" stroke-width="7" fill="none"/>
+  <!-- Flowing Lehenga Skirt -->
+  <path d="M342 406 L498 406 L628 846 C500 882 340 882 212 846 Z" fill="url(#lehengaGold)"/>
+  <rect x="338" y="388" width="164" height="24" rx="4" fill="url(#gold8)"/>
+  <!-- Architectural Gold Embroidery Panels on Lehenga -->
+  <g stroke="#E8CE96" stroke-width="2.5" fill="none">
+    <path d="M372 412 L292 854"/>
+    <path d="M420 412 L420 868"/>
+    <path d="M468 412 L548 854"/>
+    <path d="M222 790 C340 826 500 826 618 790" stroke-width="8" stroke="url(#gold8)"/>
+    <path d="M236 742 C345 776 495 776 604 742" stroke-width="3" stroke-dasharray="8 6"/>
+  </g>
+  <!-- Sheer Cream & Gold Draped Dupatta Across Shoulder -->
+  <path d="M340 198 C306 290 282 418 258 560 C296 574 342 560 368 524 C394 402 418 294 468 206 Z" fill="#FDF9F1" fill-opacity="0.72" stroke="url(#gold8)" stroke-width="4"/>
+  <!-- Atelier Fabric Swatches & Sketch Pad on Left -->
+  <g transform="translate(64 460)">
+    <rect x="0" y="0" width="144" height="190" rx="10" fill="#FDFBF7" stroke="#B08D57" stroke-width="2.5" transform="rotate(-6)"/>
+    <!-- Fashion Croquis Sketch Lines Inside Pad -->
+    <path d="M68 26 C56 42 54 64 68 82 C44 106 32 146 28 170 L108 170 C104 146 92 106 68 82 C82 64 80 42 68 26 Z" stroke="#641E2B" stroke-width="2" fill="none" transform="rotate(-6)"/>
+    <!-- Silk Swatch Cards -->
+    <rect x="14" y="216" width="84" height="58" rx="6" fill="#641E2B" stroke="#B08D57" stroke-width="2" transform="rotate(-8 14 216)"/>
+    <rect x="38" y="236" width="84" height="58" rx="6" fill="#B08D57" stroke="#FDFBF7" stroke-width="2" transform="rotate(4 38 236)"/>
+    <rect x="64" y="256" width="84" height="58" rx="6" fill="#F8F3EA" stroke="#B08D57" stroke-width="2" transform="rotate(12 64 256)"/>
+  </g>
+</svg>

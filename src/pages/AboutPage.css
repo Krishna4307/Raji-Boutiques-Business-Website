@@ -1,0 +1,130 @@
+.about-main-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 44px;
+  align-items: start;
+}
+.about-paragraph {
+  font-size: 1.03rem;
+  color: var(--color-text-muted);
+  margin-bottom: 18px;
+}
+.about-gallery-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 28px;
+}
+.about-gallery-strip img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gold);
+  box-shadow: var(--shadow-sm);
+}
+.about-profile-card {
+  padding: 28px;
+  background: var(--color-cream);
+}
+
+.about-profile-card h3 {
+  font-size: 1.8rem;
+  color: var(--color-burgundy-dark);
+  margin-bottom: 18px;
+}
+.credential-table {
+  margin: 0 0 24px;
+  display: grid;
+  gap: 12px;
+}
+.credential-table div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+.credential-table dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+.credential-table dd {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--color-burgundy-dark);
+  text-align: right;
+}
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.mv-card {
+  padding: 32px;
+}
+.mv-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--color-cream);
+  border: 1px solid var(--color-gold);
+  color: var(--color-burgundy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.mv-card h3 {
+  font-size: 1.65rem;
+  color: var(--color-burgundy-dark);
+  margin-bottom: 10px;
+}
+.mv-card p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+.about-card-cta .btn{
+  width: 450px;
+}
+
+@media (max-width: 900px) {
+  .about-main-grid,
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .about-gallery-strip {
+    grid-template-columns: 1fr;
+  }
+  .credential-table div {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .credential-table dd {
+    text-align: left;
+  }
+}
+
+
+
+@media (max-width: 600px) {
+  .about-page .section2 {background-color: white;}
+  .about-page .section3 {background-color: white;}
+  .about-page .section4 {background-color: white;}
+  .about-main-grid { gap: 28px; grid-template-columns: minmax(0, 1fr); }
+  .about-gallery-strip { gap: 14px; }
+  .about-profile-card { padding: 20px; }
+  .about-profile-card h3 { font-size: 1.5rem; }
+  .credential-table dd { overflow-wrap: anywhere; }
+  .about-card-cta .btn { width: 87%; }
+  .mission-vision-grid { gap: 20px; }
+  .mv-card { padding: 22px; }
+  .mv-card h3 { font-size: 1.4rem; }
+}

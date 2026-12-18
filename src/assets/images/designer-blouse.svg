@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="60%" stop-color="#F1E6D5"/>
+      <stop offset="100%" stop-color="#DFCBB0"/>
+    </linearGradient>
+    <linearGradient id="burgundySilk" x1="220" y1="230" x2="590" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#852B3C"/>
+      <stop offset="48%" stop-color="#641E2B"/>
+      <stop offset="100%" stop-color="#3F0E18"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7CFA0"/>
+      <stop offset="50%" stop-color="#B08D57"/>
+      <stop offset="100%" stop-color="#7D5D2E"/>
+    </linearGradient>
+    <linearGradient id="linen2" x1="300" y1="180" x2="500" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EADF"/>
+      <stop offset="100%" stop-color="#D4BEA0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="884" rx="185" ry="26" fill="#392D27" fill-opacity="0.16"/>
+  <!-- Brass Mannequin Stand -->
+  <rect x="392" y="618" width="16" height="252" fill="url(#goldTrim)"/>
+  <path d="M312 874 Q400 846 488 874 L504 886 L296 886 Z" fill="url(#goldTrim)"/>
+  <circle cx="400" cy="144" r="24" fill="url(#goldTrim)"/>
+  <path d="M368 176 L432 176 L444 236 C496 254 532 280 540 332 L512 590 C498 634 456 650 400 650 C344 650 302 634 288 590 L260 332 C268 280 304 254 356 236 Z" fill="url(#linen2)"/>
+  <!-- Designer Sweetheart Blouse with Elbow Sleeves -->
+  <path d="M328 240 C354 276 382 292 400 318 C418 292 446 276 472 240 L542 268 C584 290 618 354 624 448 L544 466 L526 364 L508 532 C446 548 354 548 292 532 L274 364 L256 466 L176 448 C182 354 216 290 258 268 Z" fill="url(#burgundySilk)" stroke="#3B0D16" stroke-width="2"/>
+  <!-- Sculpted Gold Zari Borders -->
+  <path d="M328 240 C354 276 382 292 400 318 C418 292 446 276 472 240" stroke="url(#goldTrim)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M176 440 L256 458" stroke="url(#goldTrim)" stroke-width="14"/>
+  <path d="M624 440 L544 458" stroke="url(#goldTrim)" stroke-width="14"/>
+  <path d="M292 524 C354 540 446 540 508 524" stroke="url(#goldTrim)" stroke-width="10" fill="none"/>
+  <!-- Sleeve Pleats & Designer Scallop Motifs -->
+  <path d="M204 334 C222 362 230 398 232 436" stroke="#9B3B4D" stroke-width="2"/>
+  <path d="M234 316 C246 352 252 396 252 442" stroke="#9B3B4D" stroke-width="2"/>
+  <path d="M596 334 C578 362 570 398 568 436" stroke="#9B3B4D" stroke-width="2"/>
+  <path d="M566 316 C554 352 548 396 548 442" stroke="#9B3B4D" stroke-width="2"/>
+  <!-- Gold Motifs on Bodice & Sleeves -->
+  <g stroke="#E6CC9A" stroke-width="2" fill="none">
+    <path d="M342 352 Q364 332 384 352 Q364 374 342 352 Z"/>
+    <path d="M416 352 Q436 332 458 352 Q436 374 416 352 Z"/>
+    <circle cx="363" cy="352" r="4" fill="#E6CC9A"/>
+    <circle cx="437" cy="352" r="4" fill="#E6CC9A"/>
+    <path d="M332 420 C350 400 375 400 390 420"/>
+    <path d="M410 420 C425 400 450 400 468 420"/>
+    <circle cx="216" cy="404" r="6" fill="#E6CC9A"/>
+    <circle cx="584" cy="404" r="6" fill="#E6CC9A"/>
+  </g>
+  <!-- Delicate Pearl Tassel Drop at Center -->
+  <line x1="400" y1="322" x2="400" y2="348" stroke="#E7CFA0" stroke-width="2"/>
+  <circle cx="400" cy="354" r="6" fill="#FAF2E4" stroke="#B08D57" stroke-width="1.5"/>
+</svg>

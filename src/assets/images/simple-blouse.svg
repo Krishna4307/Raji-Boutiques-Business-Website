@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="55%" stop-color="#F6EFE2"/>
+      <stop offset="100%" stop-color="#E7D8C3"/>
+    </linearGradient>
+    <radialGradient id="spot1" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E7D8C3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linen1" x1="250" y1="180" x2="550" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE4D2"/>
+      <stop offset="50%" stop-color="#E2D1B8"/>
+      <stop offset="100%" stop-color="#CDB697"/>
+    </linearGradient>
+    <linearGradient id="silkCream" x1="220" y1="260" x2="580" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="45%" stop-color="#F6EBDA"/>
+      <stop offset="100%" stop-color="#DFC8A8"/>
+    </linearGradient>
+    <linearGradient id="goldStand" x1="370" y1="120" x2="430" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8BC88"/>
+      <stop offset="50%" stop-color="#A8824A"/>
+      <stop offset="100%" stop-color="#76572B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg1)"/>
+  <rect width="800" height="960" fill="url(#spot1)"/>
+  <ellipse cx="400" cy="882" rx="190" ry="28" fill="#392D27" fill-opacity="0.14"/>
+  <!-- Dress Form Stand -->
+  <rect x="392" y="620" width="16" height="250" rx="4" fill="url(#goldStand)"/>
+  <path d="M310 875 Q400 848 490 875 L505 886 L295 886 Z" fill="url(#goldStand)"/>
+  <circle cx="400" cy="146" r="24" fill="url(#goldStand)"/>
+  <ellipse cx="400" cy="176" rx="34" ry="12" fill="#8C6B3B"/>
+  <!-- Linen Mannequin Neck & Torso Base -->
+  <path d="M366 176 L434 176 L442 232 C498 250 536 276 544 330 L515 588 C505 636 462 652 400 652 C338 652 295 636 285 588 L256 330 C264 276 302 250 358 232 Z" fill="url(#linen1)" stroke="#B8A080" stroke-width="2"/>
+  <!-- Simple Stitched Cream Silk Saree Blouse -->
+  <path d="M336 238 C362 288 438 288 464 238 L536 266 C576 284 606 332 612 394 L538 414 L526 356 L508 526 C446 540 354 540 292 526 L274 356 L262 414 L188 394 C194 332 224 284 264 266 Z" fill="url(#silkCream)" stroke="#C6AE8C" stroke-width="2.5"/>
+  <!-- Soft Silk Fold Highlights -->
+  <path d="M294 522 C356 534 444 534 506 522" stroke="#641E2B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M336 238 C362 290 438 290 464 238" stroke="#641E2B" stroke-width="6" fill="none"/>
+  <path d="M188 394 L262 414" stroke="#641E2B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M612 394 L538 414" stroke="#641E2B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Gold Zari Edge Detail -->
+  <path d="M334 244 C362 296 438 296 466 244" stroke="#B08D57" stroke-width="2" fill="none"/>
+  <path d="M294 514 C356 526 444 526 506 514" stroke="#B08D57" stroke-width="2" fill="none"/>
+  <!-- Princess Cut Seam Lines & Center Placket -->
+  <path d="M342 254 C350 350 344 435 334 524" stroke="#B89B74" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <path d="M458 254 C450 350 456 435 466 524" stroke="#B89B74" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <line x1="400" y1="280" x2="400" y2="532" stroke="#C6AE8C" stroke-width="1.5"/>
+  <!-- Subtle Pearl Hook Buttons -->
+  <circle cx="400" cy="316" r="4" fill="#641E2B"/>
+  <circle cx="400" cy="364" r="4" fill="#641E2B"/>
+  <circle cx="400" cy="412" r="4" fill="#641E2B"/>
+  <circle cx="400" cy="460" r="4" fill="#641E2B"/>
+  <circle cx="400" cy="502" r="4" fill="#641E2B"/>
+  <!-- Armhole Tailoring Seams -->
+  <path d="M274 356 C284 316 286 286 274 268" stroke="#C6AE8C" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <path d="M526 356 C516 316 514 286 526 268" stroke="#C6AE8C" stroke-width="1.8" stroke-dasharray="5 4"/>
+</svg>

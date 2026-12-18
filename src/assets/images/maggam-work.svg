@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7EFE2"/>
+      <stop offset="100%" stop-color="#DECBB0"/>
+    </linearGradient>
+    <linearGradient id="wood4" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A5A36"/>
+      <stop offset="50%" stop-color="#6B4223"/>
+      <stop offset="100%" stop-color="#4A2B14"/>
+    </linearGradient>
+    <linearGradient id="silk4" x1="120" y1="140" x2="680" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#762232"/>
+      <stop offset="55%" stop-color="#5B1624"/>
+      <stop offset="100%" stop-color="#3E0B15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg4)"/>
+  <!-- Rectangular Wooden Maggam Adda Frame -->
+  <rect x="64" y="106" width="672" height="748" rx="14" fill="url(#wood4)" stroke="#3B210E" stroke-width="4"/>
+  <rect x="108" y="150" width="584" height="660" rx="6" fill="url(#silk4)" stroke="#330810" stroke-width="4"/>
+  <!-- Tension Cords along Maggam Frame -->
+  <g stroke="#E5D5BA" stroke-width="3" opacity="0.85">
+    <line x1="88" y1="210" x2="112" y2="224"/><line x1="88" y1="290" x2="112" y2="304"/>
+    <line x1="88" y1="370" x2="112" y2="384"/><line x1="88" y1="450" x2="112" y2="464"/>
+    <line x1="88" y1="530" x2="112" y2="544"/><line x1="88" y1="610" x2="112" y2="624"/>
+    <line x1="88" y1="690" x2="112" y2="704"/>
+    <line x1="712" y1="210" x2="688" y2="224"/><line x1="712" y1="290" x2="688" y2="304"/>
+    <line x1="712" y1="370" x2="688" y2="384"/><line x1="712" y1="450" x2="688" y2="464"/>
+    <line x1="712" y1="530" x2="688" y2="544"/><line x1="712" y1="610" x2="688" y2="624"/>
+    <line x1="712" y1="690" x2="688" y2="704"/>
+  </g>
+  <!-- Close-up Intricate Maggam Lotus & Peacock Embroidery Motif -->
+  <g transform="translate(400 475)">
+    <!-- Outer Gold Kasab Vine -->
+    <circle cx="0" cy="0" r="196" stroke="#D8B676" stroke-width="3" stroke-dasharray="10 6" opacity="0.7"/>
+    <circle cx="0" cy="0" r="168" stroke="#E9CF98" stroke-width="4"/>
+    <!-- Lotus Petals -->
+    <path d="M0 -145 C42 -96 42 -36 0 -6 C-42 -36 -42 -96 0 -145 Z" fill="#B08D57" fill-opacity="0.35" stroke="#F0D8A6" stroke-width="4"/>
+    <path d="M145 0 C96 42 36 42 6 0 C36 -42 96 -42 145 0 Z" fill="#B08D57" fill-opacity="0.35" stroke="#F0D8A6" stroke-width="4"/>
+    <path d="M0 145 C-42 96 -42 36 0 6 C42 36 42 96 0 145 Z" fill="#B08D57" fill-opacity="0.35" stroke="#F0D8A6" stroke-width="4"/>
+    <path d="M-145 0 C-96 -42 -36 -42 -6 0 C-36 42 -96 42 -145 0 Z" fill="#B08D57" fill-opacity="0.35" stroke="#F0D8A6" stroke-width="4"/>
+    <path d="M102 -102 C82 -44 44 -14 4 -4 C14 -44 44 -82 102 -102 Z" fill="#C9A567" fill-opacity="0.3" stroke="#E8CA8F" stroke-width="3"/>
+    <path d="M102 102 C44 82 14 44 4 4 C44 14 82 44 102 102 Z" fill="#C9A567" fill-opacity="0.3" stroke="#E8CA8F" stroke-width="3"/>
+    <path d="M-102 102 C-82 44 -44 14 -4 4 C-14 44 -44 82 -102 102 Z" fill="#C9A567" fill-opacity="0.3" stroke="#E8CA8F" stroke-width="3"/>
+    <path d="M-102 -102 C-44 -82 -14 -44 -4 -4 C-44 -14 -82 -44 -102 -102 Z" fill="#C9A567" fill-opacity="0.3" stroke="#E8CA8F" stroke-width="3"/>
+    <!-- Center Kundan Stone & Pearl Ring -->
+    <circle cx="0" cy="0" r="34" fill="#8C2A3B" stroke="#F3DCAC" stroke-width="5"/>
+    <circle cx="0" cy="0" r="16" fill="#FAF2E4"/>
+  </g>
+  <!-- Pearls & Gold Beads Studded Along Motif -->
+  <g fill="#FAF4E8" stroke="#B08D57" stroke-width="1.5">
+    <circle cx="400" cy="307" r="7"/><circle cx="484" cy="330" r="6"/><circle cx="545" cy="391" r="6"/>
+    <circle cx="568" cy="475" r="7"/><circle cx="545" cy="559" r="6"/><circle cx="484" cy="620" r="6"/>
+    <circle cx="400" cy="643" r="7"/><circle cx="316" cy="620" r="6"/><circle cx="255" cy="559" r="6"/>
+    <circle cx="232" cy="475" r="7"/><circle cx="255" cy="391" r="6"/><circle cx="316" cy="330" r="6"/>
+  </g>
+  <!-- Maggam Needle & Trailing Gold Zari Thread -->
+  <path d="M510 420 L654 252" stroke="#DCE2E8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M642 266 L662 242" stroke="#B08D57" stroke-width="9" stroke-linecap="round"/>
+  <path d="M510 420 C542 486 608 518 648 594 C664 624 624 662 590 642" stroke="#F0D8A6" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,128 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(253, 251, 247, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 4px 20px rgba(57, 45, 39, 0.04);
+  text-decoration: none
+}
+.btn {
+  text-decoration: none;
+}
+.header-inner {
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.primary-nav {
+  display: flex;
+  align-items: center;
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+}
+.nav-link {
+  position: relative;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--color-text);
+  padding: 6px 0;
+  transition: color var(--transition);
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--color-gold);
+  transition: width var(--transition);
+}
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-burgundy);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-cream);
+  color: var(--color-burgundy);
+  cursor: pointer;
+}
+.mobile-nav-drawer {
+  display: none;
+  background: var(--color-ivory);
+  margin-bottom: 12px;
+  border-top: 1px solid var(--color-border);
+  padding: 18px 24px 24px;
+  box-shadow: var(--shadow-md);
+}
+.mobile-nav-list {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.mobile-nav-link {
+  display: block;
+  padding: 11px 14px;
+  border-radius: 10px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+.mobile-nav-link.active,
+.mobile-nav-link:hover {
+  background: var(--color-cream);
+  color: var(--color-burgundy);
+}
+.mobile-nav-cta {
+  display: grid;
+  gap: 10px;
+  width: 90%;
+}
+
+@media (max-width: 992px) {
+  .primary-nav,
+  .header-cta {
+    display: none;
+  }
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+  .mobile-nav-drawer {
+    display: block;
+  }
+}
+
+@media (max-width: 992px) {
+  .site-header{
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+    width: 107%;
+  }
+}

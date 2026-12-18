@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF4EA"/>
+      <stop offset="55%" stop-color="#EFE2CE"/>
+      <stop offset="100%" stop-color="#DAC1A0"/>
+    </linearGradient>
+    <linearGradient id="velvet3" x1="210" y1="220" x2="590" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E2031"/>
+      <stop offset="50%" stop-color="#581220"/>
+      <stop offset="100%" stop-color="#360811"/>
+    </linearGradient>
+    <linearGradient id="zari3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2DFAF"/>
+      <stop offset="50%" stop-color="#B8904C"/>
+      <stop offset="100%" stop-color="#7A5722"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg3)"/>
+  <ellipse cx="400" cy="884" rx="195" ry="28" fill="#392D27" fill-opacity="0.18"/>
+  <!-- Gold Stand -->
+  <rect x="392" y="616" width="16" height="254" fill="url(#zari3)"/>
+  <path d="M306 875 Q400 844 494 875 L510 886 L290 886 Z" fill="url(#zari3)"/>
+  <circle cx="400" cy="142" r="24" fill="url(#zari3)"/>
+  <path d="M366 174 L434 174 L444 234 C498 252 532 280 540 330 L512 590 C498 634 456 650 400 650 C344 650 302 634 288 590 L260 330 C268 280 302 252 356 234 Z" fill="#EADAC2"/>
+  <!-- Elaborate Bridal Velvet Blouse -->
+  <path d="M324 238 C354 318 446 318 476 238 L546 268 C588 290 622 358 628 456 L546 472 L526 364 L508 536 C446 552 354 552 292 536 L274 364 L254 472 L172 456 C178 358 212 290 254 268 Z" fill="url(#velvet3)" stroke="#2F070E" stroke-width="2"/>
+  <!-- Dense Bridal Zardosi Neckline Arch & Temple Border -->
+  <path d="M324 238 C354 318 446 318 476 238" stroke="url(#zari3)" stroke-width="18" fill="none"/>
+  <path d="M312 246 C348 338 452 338 488 246" stroke="#F4E2B6" stroke-width="3" stroke-dasharray="4 6" fill="none"/>
+  <!-- Heavy Embroidered Sleeves -->
+  <path d="M174 444 L256 462 L264 416 L184 398 Z" fill="url(#zari3)"/>
+  <path d="M626 444 L544 462 L536 416 L616 398 Z" fill="url(#zari3)"/>
+  <!-- Sleeve Mandala & Paisley Motifs -->
+  <g stroke="#F2DFAF" stroke-width="2.2" fill="none">
+    <circle cx="222" cy="348" r="22"/>
+    <circle cx="222" cy="348" r="10" fill="#E6C88A" fill-opacity="0.45"/>
+    <circle cx="578" cy="348" r="22"/>
+    <circle cx="578" cy="348" r="10" fill="#E6C88A" fill-opacity="0.45"/>
+    <!-- Intricate Bodice Zardosi Vine Work -->
+    <path d="M316 346 C348 370 374 398 400 440 C426 398 452 370 484 346"/>
+    <path d="M304 410 C340 432 372 460 400 492 C428 460 460 432 496 410"/>
+    <circle cx="400" cy="368" r="14"/>
+    <circle cx="352" cy="396" r="10"/>
+    <circle cx="448" cy="396" r="10"/>
+    <circle cx="332" cy="462" r="9"/>
+    <circle cx="468" cy="462" r="9"/>
+  </g>
+  <!-- Pearl & Kundan Embellishments -->
+  <g fill="#FDF8EE">
+    <circle cx="400" cy="368" r="5"/>
+    <circle cx="352" cy="396" r="4"/>
+    <circle cx="448" cy="396" r="4"/>
+    <circle cx="332" cy="462" r="4"/>
+    <circle cx="468" cy="462" r="4"/>
+    <circle cx="358" cy="298" r="3.5"/>
+    <circle cx="380" cy="312" r="3.5"/>
+    <circle cx="400" cy="316" r="4"/>
+    <circle cx="420" cy="312" r="3.5"/>
+    <circle cx="442" cy="298" r="3.5"/>
+    <!-- Pearl Latkan Drops at Hem & Sleeves -->
+    <circle cx="192" cy="462" r="4.5"/><circle cx="212" cy="466" r="4.5"/><circle cx="232" cy="470" r="4.5"/>
+    <circle cx="608" cy="462" r="4.5"/><circle cx="588" cy="466" r="4.5"/><circle cx="568" cy="470" r="4.5"/>
+  </g>
+  <!-- Hem Zardosi Belt -->
+  <path d="M292 522 C354 538 446 538 508 522 L508 538 C446 554 354 554 292 538 Z" fill="url(#zari3)"/>
+</svg>

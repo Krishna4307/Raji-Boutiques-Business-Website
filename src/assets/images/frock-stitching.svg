@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF8F1"/>
+      <stop offset="100%" stop-color="#E6D5BD"/>
+    </linearGradient>
+    <linearGradient id="frockBurgundy" x1="240" y1="220" x2="560" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2D3E"/>
+      <stop offset="50%" stop-color="#641E2B"/>
+      <stop offset="100%" stop-color="#45101A"/>
+    </linearGradient>
+    <linearGradient id="frockCream" x1="200" y1="420" x2="600" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F6EAD7"/>
+      <stop offset="100%" stop-color="#DEC6A4"/>
+    </linearGradient>
+    <linearGradient id="gold7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAD2A0"/>
+      <stop offset="100%" stop-color="#9A753C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg7)"/>
+  <ellipse cx="400" cy="884" rx="200" ry="24" fill="#392D27" fill-opacity="0.14"/>
+  <!-- Gold Boutique Hanger & Stand -->
+  <rect x="394" y="750" width="12" height="124" fill="url(#gold7)"/>
+  <path d="M324 876 Q400 852 476 876 L490 886 L310 886 Z" fill="url(#gold7)"/>
+  <circle cx="400" cy="144" r="20" fill="url(#gold7)"/>
+  <path d="M372 170 L428 170 L438 220 L362 220 Z" fill="#E8D7BF"/>
+  <!-- Puff Cap Sleeves -->
+  <ellipse cx="268" cy="276" rx="46" ry="38" fill="url(#frockBurgundy)" stroke="#B08D57" stroke-width="2"/>
+  <ellipse cx="532" cy="276" rx="46" ry="38" fill="url(#frockBurgundy)" stroke="#B08D57" stroke-width="2"/>
+  <!-- Sculpted Frock Bodice -->
+  <path d="M326 220 C356 268 444 268 474 220 L512 248 L484 426 L316 426 L288 248 Z" fill="url(#frockBurgundy)" stroke="#3D0D16" stroke-width="2"/>
+  <path d="M326 220 C356 268 444 268 474 220" stroke="url(#gold7)" stroke-width="6" fill="none"/>
+  <!-- Waist Sash & Bow -->
+  <rect x="312" y="408" width="176" height="30" rx="6" fill="url(#gold7)"/>
+  <path d="M400 423 L354 396 C340 390 334 420 356 426 Z" fill="#DFC086" stroke="#8C6730" stroke-width="1.5"/>
+  <path d="M400 423 L446 396 C460 390 466 420 444 426 Z" fill="#DFC086" stroke="#8C6730" stroke-width="1.5"/>
+  <circle cx="400" cy="423" r="10" fill="#641E2B" stroke="#F0D8A6" stroke-width="2"/>
+  <!-- Pleated Flared Frock Skirt -->
+  <path d="M312 438 L488 438 C550 568 602 688 634 786 C480 822 320 822 166 786 C198 688 250 568 312 438 Z" fill="url(#frockCream)" stroke="#C6AB84" stroke-width="2"/>
+  <!-- Pleat Folds -->
+  <g stroke="#CDB48F" stroke-width="2">
+    <path d="M336 438 C302 566 262 686 228 794"/>
+    <path d="M368 438 C350 568 332 690 318 806"/>
+    <path d="M400 438 L400 812"/>
+    <path d="M432 438 C450 568 468 690 482 806"/>
+    <path d="M464 438 C498 566 538 686 572 794"/>
+  </g>
+  <!-- Rich Burgundy & Gold Frock Border -->
+  <path d="M180 738 C320 774 480 774 620 738 L634 786 C480 822 320 822 166 786 Z" fill="url(#frockBurgundy)"/>
+  <path d="M180 738 C320 774 480 774 620 738" stroke="url(#gold7)" stroke-width="7" fill="none"/>
+  <!-- Subtle Gold Buttis on Frock Skirt -->
+  <g fill="#B08D57">
+    <circle cx="312" cy="560" r="5"/><circle cx="400" cy="548" r="5"/><circle cx="488" cy="560" r="5"/>
+    <circle cx="268" cy="648" r="5"/><circle cx="356" cy="642" r="5"/><circle cx="444" cy="642" r="5"/><circle cx="532" cy="648" r="5"/>
+  </g>
+</svg>

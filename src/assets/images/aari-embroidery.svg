@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="100%" stop-color="#E5D6BE"/>
+    </linearGradient>
+    <linearGradient id="hoopWood" x1="120" y1="180" x2="680" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C89B62"/>
+      <stop offset="50%" stop-color="#A6763E"/>
+      <stop offset="100%" stop-color="#7C5324"/>
+    </linearGradient>
+    <linearGradient id="ivoryCloth" x1="160" y1="220" x2="640" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F5EAD8"/>
+      <stop offset="100%" stop-color="#E4D2B7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg5)"/>
+  <!-- Wooden Embroidery Hoop with Brass Tension Screw -->
+  <rect x="382" y="138" width="36" height="44" rx="4" fill="#B08D57" stroke="#7A5B2D" stroke-width="2"/>
+  <circle cx="400" cy="480" r="296" fill="url(#hoopWood)" stroke="#68431B" stroke-width="4"/>
+  <circle cx="400" cy="480" r="270" fill="url(#ivoryCloth)" stroke="#C6B192" stroke-width="3"/>
+  <!-- Aari Chain Stitch Floral & Paisley Artwork -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Swirling Stem Chain Stitches -->
+    <path d="M244 610 C290 540 340 490 400 470 C464 448 518 398 552 330" stroke="#641E2B" stroke-width="7" stroke-dasharray="10 5"/>
+    <path d="M244 610 C290 540 340 490 400 470 C464 448 518 398 552 330" stroke="#B08D57" stroke-width="2.5"/>
+    <!-- Paisley 1 -->
+    <path d="M326 420 C276 380 282 296 346 286 C394 278 422 330 396 378 C378 412 346 436 326 420 Z" fill="#641E2B" fill-opacity="0.12" stroke="#641E2B" stroke-width="6" stroke-dasharray="8 4"/>
+    <path d="M332 396 C302 368 308 320 344 314 C372 310 388 340 370 368" stroke="#B08D57" stroke-width="4" stroke-dasharray="6 4"/>
+    <!-- Paisley 2 -->
+    <path d="M474 534 C524 574 518 658 454 668 C406 676 378 624 404 576 C422 542 454 518 474 534 Z" fill="#B08D57" fill-opacity="0.18" stroke="#8C6730" stroke-width="6" stroke-dasharray="8 4"/>
+    <path d="M468 558 C498 586 492 634 456 640 C428 644 412 614 430 586" stroke="#641E2B" stroke-width="4" stroke-dasharray="6 4"/>
+    <!-- Center Rosette -->
+    <circle cx="400" cy="470" r="36" fill="#641E2B" fill-opacity="0.12" stroke="#641E2B" stroke-width="5" stroke-dasharray="7 4"/>
+    <circle cx="400" cy="470" r="16" fill="#B08D57"/>
+    <!-- Delicate Gold Leaves -->
+    <path d="M294 548 C258 518 242 482 252 456 C282 472 302 508 294 548 Z" fill="#B08D57" fill-opacity="0.22" stroke="#8C6730" stroke-width="4"/>
+    <path d="M504 402 C540 432 556 468 546 494 C516 478 496 442 504 402 Z" fill="#641E2B" fill-opacity="0.14" stroke="#641E2B" stroke-width="4"/>
+  </g>
+  <!-- Hooked Aari Needle & Silk Thread Spool Accent -->
+  <path d="M438 446 L618 230" stroke="#7A8694" stroke-width="5" stroke-linecap="round"/>
+  <path d="M438 446 C432 454 438 462 444 456" stroke="#5A6470" stroke-width="3.5" fill="none"/>
+  <rect x="576" y="214" width="68" height="22" rx="10" transform="rotate(-50 576 214)" fill="#8E6334"/>
+  <!-- Trailing Burgundy Aari Thread -->
+  <path d="M438 456 C468 504 534 522 572 586 C596 626 556 680 512 664" stroke="#641E2B" stroke-width="3.5" fill="none"/>
+  <!-- Gold Thread Spools in Corner -->
+  <rect x="116" y="754" width="64" height="92" rx="8" fill="#B08D57" stroke="#7D5D2E" stroke-width="2"/>
+  <rect x="108" y="746" width="80" height="14" rx="4" fill="#6B4223"/>
+  <rect x="108" y="840" width="80" height="14" rx="4" fill="#6B4223"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="60%" stop-color="#F3EADF"/>
+      <stop offset="100%" stop-color="#DFCCB2"/>
+    </linearGradient>
+    <linearGradient id="anarkaliSilk" x1="250" y1="180" x2="550" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="50%" stop-color="#F2E4CE"/>
+      <stop offset="100%" stop-color="#D9BE9B"/>
+    </linearGradient>
+    <linearGradient id="gold6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5CB96"/>
+      <stop offset="50%" stop-color="#B08D57"/>
+      <stop offset="100%" stop-color="#7D5D2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg6)"/>
+  <ellipse cx="400" cy="892" rx="220" ry="26" fill="#392D27" fill-opacity="0.15"/>
+  <!-- Dress Form Neck & Stand Top -->
+  <circle cx="400" cy="96" r="18" fill="url(#gold6)"/>
+  <path d="M372 118 L428 118 L434 166 L366 166 Z" fill="#E6D5BC"/>
+  <!-- Structured Bodice & Long Sleeves -->
+  <path d="M336 168 C362 214 438 214 464 168 L528 192 C558 210 578 278 584 446 L526 456 L502 288 L478 366 L322 366 L298 288 L274 456 L216 446 C222 278 242 210 272 192 Z" fill="url(#anarkaliSilk)" stroke="#C2A681" stroke-width="2"/>
+  <!-- Embroidered Burgundy & Gold Yoke -->
+  <path d="M336 168 C362 214 438 214 464 168 L482 260 L318 260 Z" fill="#641E2B"/>
+  <path d="M336 168 C362 214 438 214 464 168" stroke="url(#gold6)" stroke-width="6" fill="none"/>
+  <rect x="316" y="346" width="168" height="22" rx="4" fill="url(#gold6)"/>
+  <!-- Flowing Kalidar Pleated Skirt -->
+  <path d="M318 368 L482 368 L612 854 C520 882 280 882 188 854 Z" fill="url(#anarkaliSilk)" stroke="#BFA37E" stroke-width="2"/>
+  <!-- Vertical Tailored Kalidar Seam Lines -->
+  <g stroke="#C6AC88" stroke-width="1.8">
+    <line x1="344" y1="368" x2="246" y2="858"/>
+    <line x1="372" y1="368" x2="320" y2="868"/>
+    <line x1="400" y1="368" x2="400" y2="872"/>
+    <line x1="428" y1="368" x2="480" y2="868"/>
+    <line x1="456" y1="368" x2="554" y2="858"/>
+  </g>
+  <!-- Deep Burgundy & Gold Hem Border -->
+  <path d="M198 814 C290 842 510 842 602 814 L612 854 C520 882 280 882 188 854 Z" fill="#641E2B"/>
+  <path d="M198 814 C290 842 510 842 602 814" stroke="url(#gold6)" stroke-width="7" fill="none"/>
+  <!-- Gold Sleeve Cuffs & Yoke Detail -->
+  <rect x="216" y="424" width="58" height="20" transform="rotate(6 216 424)" fill="url(#gold6)"/>
+  <rect x="526" y="430" width="58" height="20" transform="rotate(-6 526 430)" fill="url(#gold6)"/>
+  <circle cx="400" cy="226" r="14" stroke="#E5CB96" stroke-width="2.5"/>
+  <circle cx="362" cy="222" r="8" stroke="#E5CB96" stroke-width="2"/>
+  <circle cx="438" cy="222" r="8" stroke="#E5CB96" stroke-width="2"/>
+</svg>
