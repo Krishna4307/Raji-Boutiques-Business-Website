@@ -85,4 +85,7 @@
   .service-card-actions {
     grid-template-columns: 1fr;
   }
+  .service-card{
+    margin-left: -12px;
+  }
 }

@@ -144,5 +144,20 @@
   .skill-card { padding: 14px 16px; gap: 12px; }
   .skill-num { width: 36px; height: 36px; font-size: 1rem; }
   .skill-text { font-size: 0.94rem; }
+}
 
+@media (max-width: 360px) {
+  .founder-page .section3{margin-top: 8px;padding-top: 5px;}
+  .founder-image-stage { padding: 12px; }
+  .founder-portrait-img { max-height: 360px; }
+  .founder-role-badge { font-size: 0.84rem; padding: 5px 12px; }
+  .founder-bio { font-size: 0.96rem; }
+  .founder-stats-row { gap: 8px; }
+  .founder-stat-box { padding: 12px 8px; }
+  .founder-stat-box strong { font-size: 1.05rem; }
+  .founder-stat-box span { font-size: 0.7rem; }
+  .founder-location-line { font-size: 0.9rem; }
+  .skill-card { padding: 12px 14px; gap: 10px; }
+  .skill-num { width: 32px; height: 32px; font-size: 0.9rem; }
+  .skill-text { font-size: 0.88rem; gap: 8px; }
 }

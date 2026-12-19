@@ -128,3 +128,18 @@
   .mv-card { padding: 22px; }
   .mv-card h3 { font-size: 1.4rem; }
 }
+
+@media (max-width: 360px) {
+  .about-page .section4{padding-top: 15px;}
+  .about-page .section1 h1{width: 95%;}
+  .about-paragraph { font-size: 0.96rem; }
+  .about-gallery-strip { gap: 10px; }
+  .about-profile-card { padding: 16px; }
+  .about-profile-card h3 { font-size: 1.35rem; }
+  .credential-table { gap: 10px; }
+  .credential-table dt { font-size: 0.74rem; }
+  .credential-table dd { font-size: 0.88rem; }
+  .mv-card { padding: 18px; }
+  .mv-icon { width: 44px; height: 44px; margin-bottom: 14px; }
+  .mv-card h3 { font-size: 1.25rem; }
+}

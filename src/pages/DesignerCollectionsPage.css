@@ -147,3 +147,18 @@
   .collections-grid { gap: 20px; }
   .collections-placeholder-note { padding: 12px 14px; font-size: 0.8rem; }
 }
+
+@media (max-width: 360px) {
+  .collections-page .section2{background-color: white;}
+  .collections-page .section2 .container .collections-placeholder-note{width: 95vw; font-size: 14px;}
+  .collections-page .page-banner{padding-right: 12px; margin-top: 12px;}
+  .search-input-wrap,
+  .sort-select-wrap { height: 44px; padding: 0 12px; }
+  .search-input-wrap input { font-size: 0.9rem; }
+  .sort-select-wrap { font-size: 0.82rem; }
+  .category-filter-bar { gap: 6px; }
+  .category-tab-btn { padding: 7px 12px; font-size: 0.78rem; }
+  .results-summary-row { font-size: 0.84rem; margin-bottom: 18px; }
+  .collections-grid { gap: 16px; margin-left: 25px;}
+  .empty-collections-state { padding: 32px 16px; }
+}

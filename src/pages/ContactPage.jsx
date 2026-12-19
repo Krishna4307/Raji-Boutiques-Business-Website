@@ -13,7 +13,7 @@ export default function ContactPage() {
             <Sparkles size={14} /> Visit or Connect
           </span>
           <h1>Contact {contactInfo.boutiqueName}</h1>
-          <p style={{width:"80%"}}>
+          <p style={{width:"75%"}}>
             Visit our Kukatpally studio or connect via WhatsApp, phone, or email
             to discuss custom bridal couture, saree blouses, and alterations.
           </p>

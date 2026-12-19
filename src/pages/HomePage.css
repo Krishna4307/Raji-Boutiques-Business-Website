@@ -315,3 +315,38 @@
   .home-page .section5{background-color: white;}
   .home-page .section6{background-color: white;}
 }
+
+@media (max-width: 360px) {
+  /* .home-page{background-color: white;} */
+  .hero-section { padding: 32px 0 40px;}
+  .home-page .hero-cta-group .btn{
+    width: 75%;
+  }
+  .home-page .eyebrow-badge{width: 90%;}
+  .home-page .section1{background-color:white;}
+  .home-page .hero-cta-group{background-color:white;}
+  .home-page .hero-visual{background-color: white;}
+
+  /* .home-page .section3{margin-left: 0px;} */
+  .hero-title { font-size: 1.75rem; width: 97%;}
+  .hero-kicker { font-size: 0.74rem; letter-spacing: 0.12em; }
+  .hero-description { font-size: 0.96rem; }
+  .hero-floating-card { padding: 8px 12px; }
+  .floating-label { font-size: 0.62rem; }
+  .hero-floating-card strong { font-size: 1rem; }
+  .hero-floating-card span:last-child { font-size: 0.72rem; }
+  /* .home-page .achievements-band {} */
+
+  .home-page .achievements-band {padding-right: 32px;width: 102vw;margin-left: -10px;}
+  .achievement-item { padding: 6px 4px 12px;}
+  .achievement-num { font-size: 1.5rem; }
+  .achievement-label { font-size: 0.74rem; }
+  .achievement-note { font-size: 0.72rem;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  .about-lead { font-size: 0.98rem; }
+  .about-location-pill { padding: 8px 12px; font-size: 0.8rem; }
+  .four-col-grid .service-card-actions .btn { width: auto; flex: 1 1 0; min-width: 0; }
+  .designer-role-line { font-size: 0.96rem; }
+  .designer-highlight-skills li { font-size: 0.86rem; }
+  .home-designer-img { max-height: 360px; }
+
+}

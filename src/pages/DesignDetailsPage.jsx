@@ -57,7 +57,7 @@ export default function DesignDetailsPage() {
         </div>
       </div>
 
-      <section className="section-padding-sm surface-ivory">
+      <section className="section-padding-sm surface-ivory section1">
         <div className="container details-main-grid">
           {/* Left Stage: Interactive 3D Viewer & Image Gallery */}
           <div className="details-visual-stage">

@@ -117,3 +117,19 @@
   .studio-panel-actions .btn { width: 85%; }
   .contact-page .section2{background-color: white;}
 }
+
+@media (max-width: 360px) {
+  .contact-page .page-banner{width: 100vw;}
+  .contact-page .page-banner span{font-size: 16px;}
+  .contact-page .page-banner h1{width: 95%; font-size: 32px;}
+  .contact-cards-grid { gap: 12px; }
+  .contact-info-card { padding: 16px; }
+  .contact-icon-wrap { width: 40px; height: 40px; margin-bottom: 10px; }
+  .contact-info-card h3 { font-size: 1.1rem; }
+  .contact-primary-val { font-size: 0.92rem; }
+  .contact-sub-val { font-size: 0.84rem; }
+  .contact-action-link { font-size: 0.82rem; }
+  .contact-studio-panel { padding: 18px; }
+  .contact-studio-panel h2 { font-size: 1.3rem; }
+  .contact-studio-panel p { font-size: 0.88rem; margin-bottom: 16px; }
+}

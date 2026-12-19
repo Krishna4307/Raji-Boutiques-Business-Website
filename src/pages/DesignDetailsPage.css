@@ -253,3 +253,28 @@
   .size-option-btn { padding: 7px 14px; }
   .not-found-box { padding: 32px 16px; }
 }
+
+
+@media (max-width: 360px) {
+  .design-details-page{background-color: rgb(255, 254, 254); border: none;}
+  .design-details-page .section1{background-color:white;margin-left: 14px;}
+  .details-breadcrumb-bar{background-color: rgb(255, 254, 254)}
+  .back-link { font-size: 0.78rem; gap: 6px; }
+  .design-code-tag { font-size: 0.72rem; padding: 3px 10px; }
+  .mode-btn { padding: 9px 6px; font-size: 0.72rem; gap: 4px; }
+  .gallery-main-frame { max-height: 360px; }
+  .gallery-caption-pill { font-size: 0.7rem; padding: 5px 10px; bottom: 10px; left: 10px; }
+  .gallery-thumb-strip { gap: 6px; }
+  .thumb-btn span { font-size: 0.62rem; }
+  .details-title { font-size: 1.7rem; }
+  .details-price { font-size: 1.2rem; }
+  .details-description { font-size: 0.94rem; margin-bottom: 18px; }
+  .details-spec-panel { padding: 14px; gap: 12px; }
+  .details-spec-item { gap: 10px; }
+  .details-spec-item strong { font-size: 0.88rem; }
+  .spec-label { font-size: 0.7rem; }
+  .size-option-btn { padding: 6px 12px; font-size: 0.8rem; }
+  .design-details-page .details-action-box .btn-outline{
+    width: 85%;
+  }
+}

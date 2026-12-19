@@ -225,3 +225,28 @@
   .whatsapp-info-note { padding: 20px; }
   .privacy-card h2 { font-size: 1.3rem; }
 }
+
+@media (max-width: 360px) {
+  .order-page .page-banner{margin-left: 15px;}
+  .order-page .page-banner .section-kicker{margin-left: -20px; font-size: 14px;}
+  .order-page .page-banner h1{width: 90%;}
+  .order-page .page-banner p{margin-left: 5px;}
+  .order-form-card { padding: 16px; }
+  .order-card-header h2 { font-size: 1.35rem; }
+  .selected-preview-strip { gap: 10px; padding: 10px; }
+  .order-page .section2{width: 105%;}
+  .selected-preview-strip strong { font-size: 0.9rem; }
+  .selected-preview-strip span { font-size: 0.78rem; }
+  .form-group label { font-size: 0.82rem; }
+  .form-group select,
+  .form-group textarea { padding: 10px 12px; }
+  .field-error { font-size: 0.76rem; }
+  .whatsapp-preview-card { padding: 14px; }
+  .wp-note { font-size: 0.82rem; }
+  .wp-message-box { padding: 10px; font-size: 0.76rem; }
+  .privacy-card,
+  .whatsapp-info-note { padding: 16px; }
+  .privacy-icon-badge { width: 44px; height: 44px; }
+  .privacy-card p { font-size: 0.88rem; }
+  .whatsapp-info-note ol { padding-left: 16px; font-size: 0.86rem; }
+}

@@ -89,3 +89,14 @@
     /* align-self: center; */
   }
 }
+
+@media (max-width: 360px) {
+  .site-footer{
+    width: 95vw;
+    padding-top: 25px;
+    margin-left: 5px;
+  }
+  .site-footer .footer-brand .footer-summary{
+    width: 96%;
+  }
+}

@@ -20,7 +20,7 @@ export default function HomePage() {
     return (
     <div className="home-page">
       {/* 1. Luxury Hero Section */}
-      <section className="hero-section">
+      <section className="hero-section section1">
         <div className="container hero-grid">
           <div className="hero-content">
             <div className="eyebrow-badge">
@@ -49,7 +49,7 @@ export default function HomePage() {
             </div>
           </div>
 
-           <div className="hero-visual">
+          <div className="hero-visual">
             <div className="hero-arch-frame">
               <img
                 src={designsCollection[1].image}
@@ -93,7 +93,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. About Boutique Introduction */}
-      <section className="section-padding surface-ivory">
+      <section className="section-padding surface-ivory section3">
         <div className="container home-about-grid">
           <div className="home-about-media">
             <img
